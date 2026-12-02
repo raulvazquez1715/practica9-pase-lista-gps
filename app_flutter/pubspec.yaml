@@ -1,0 +1,21 @@
+name: pase_lista_gps
+description: "Práctica 9 - Pase de lista con GPS y dirección cercana"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.5        # Para consumir la API
+  geolocator: ^9.0.2   # Para obtener la ubicación GPS
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

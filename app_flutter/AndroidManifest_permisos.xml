@@ -1,0 +1,12 @@
+<!-- Agrega estas líneas en android/app/src/main/AndroidManifest.xml -->
+
+<!-- 1) Antes de la etiqueta <application>: -->
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+<!-- 2) Dentro de la etiqueta <application>, agrega este atributo
+     para permitir peticiones http:// (sin https) al servidor local: -->
+<application
+    android:usesCleartextTraffic="true"
+    ... >
